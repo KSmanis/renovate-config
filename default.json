@@ -77,6 +77,50 @@
       "schedule": [
         "before 4am on monday"
       ]
+    },
+    {
+      "description": "Group actionlint updates",
+      "groupName": "actionlint",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "rhysd/actionlint"
+      ]
+    },
+    {
+      "description": "Group gitleaks updates",
+      "groupName": "gitleaks",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "gitleaks/gitleaks"
+      ]
+    },
+    {
+      "description": "Group hadolint updates",
+      "groupName": "hadolint",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "hadolint/hadolint"
+      ]
+    },
+    {
+      "description": "Group yamlfmt updates",
+      "groupName": "yamlfmt",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "google/yamlfmt"
+      ]
     }
   ],
   "pyenv": {
