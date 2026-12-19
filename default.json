@@ -112,6 +112,30 @@
       ]
     },
     {
+      "description": "Group rumdl updates",
+      "groupName": "rumdl",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "rvben/rumdl",
+        "rvben/rumdl-pre-commit"
+      ]
+    },
+    {
+      "description": "Group shellcheck updates",
+      "groupName": "shellcheck",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "koalaman/shellcheck",
+        "shellcheck-py/shellcheck-py"
+      ]
+    },
+    {
       "description": "Group yamlfmt updates",
       "groupName": "yamlfmt",
       "matchManagers": [
@@ -120,6 +144,18 @@
       ],
       "matchPackageNames": [
         "google/yamlfmt"
+      ]
+    },
+    {
+      "description": "Group zizmor updates",
+      "groupName": "zizmor",
+      "matchManagers": [
+        "mise",
+        "pre-commit"
+      ],
+      "matchPackageNames": [
+        "zizmorcore/zizmor",
+        "zizmorcore/zizmor-pre-commit"
       ]
     }
   ],
